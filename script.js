@@ -29,7 +29,7 @@ const BG_GROUND_PX = 72;           // jarak jalan setapak (garis tanah gambar) d
 const BG_FRONT_FACTOR = 1.0;       // kecepatan pita tanah di depan (sama dengan rintangan supaya kaki/rintangan tidak "meluncur")
 
 // Sistem nyawa
-const MAX_HEARTS = 99;              // jumlah hati maksimal
+const MAX_HEARTS = 3;              // jumlah hati maksimal
 let DAMAGE_BOX = 1;              // hati yang hilang jika kena barrel (selalu 1 hati)
 let DAMAGE_BIRD = 1;             // hati yang hilang jika kena burung
 let INVULN_TIME = 1.5;           // detik kebal setelah terkena rintangan (dino berkedip)
@@ -2569,7 +2569,7 @@ const Boss = (function () {
     const DEATH_GROUND = 52;         // dasar tubuh naga saat tergeletak, dari dasar layar
     const FRICTION = 3.2;            // seberapa cepat bangkai ikut tergeser oleh laju dunia
 
-    const BOSS_HP = 8;               // jumlah hit Zoltrak yang valid untuk mengalahkan bos (lihat potion.js)
+    const BOSS_HP = 15;               // jumlah hit Zoltrak yang valid untuk mengalahkan bos (lihat potion.js)
     const HURT_TIME = 0.3;           // lama reaksi terluka (kilat putih + terdorong)
 
     ///////////////// DATA SPRITE (dari build.py) /////////////////
@@ -3121,7 +3121,7 @@ const Boss = (function () {
 const Beast = (function () {
     ///////////////// KONFIGURASI /////////////////
     const IMG = 'images/beast/';
-    let SPAWN_CHANCE = 0.10;         // peluang tiap rintangan baru menjadi beast
+    let SPAWN_CHANCE = 0.05;         // peluang tiap rintangan baru menjadi beast
     const SIZE_MULT = 3;             // tinggi beast = 3x tinggi rintangan biasa
     const REF_OBSTACLE_H = 90;       // tinggi tong di layar, px
     const MAX_H_FRACTION = 0.5;      // beast tidak boleh lebih tinggi dari sekian bagian layar
@@ -3143,7 +3143,7 @@ const Beast = (function () {
     const WAVE_MIN_R = 380;          // jangkauan minimum
     const WAVE_REACH = 150;          // jangkauan lebih dari posisi player (supaya pasti mengenai di tanah)
     const STUN_TIME = 0.5;           // detik stun pada player
-    const BEAST_HP = 3;              // jumlah tembakan Zoltrak untuk mengalahkan beast (miniboss)
+    const BEAST_HP = 5;              // jumlah tembakan Zoltrak untuk mengalahkan beast (miniboss)
     const BEAST_REWARD = 100;        // koin hadiah saat beast kalah
 
     ///////////////// DATA SPRITE (dari nameless_Monster.webp) /////////////////
