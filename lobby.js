@@ -633,7 +633,7 @@ const Inventory = (function () {
     const BLUE_PRICE = 30;                      // harga 1 Blue Potion di Shop (koin)
 
     function read() {
-        const out = { red: 0, blue: 0, purple: 0 };
+        const out = { red: 0, blue: 15, purple: 0 };
         try {
             const o = JSON.parse(localStorage.getItem(KEY));
             if (o) TYPES.forEach(function (t) {
